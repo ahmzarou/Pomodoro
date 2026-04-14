@@ -1,0 +1,6 @@
+# Pomodoro Timer — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+Pillow>=9.0.0       # tray icon generation
+pystray>=0.19.4     # system-tray integration
+pygame>=2.1.0       # alarm sound playback
